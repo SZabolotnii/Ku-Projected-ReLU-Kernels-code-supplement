@@ -1,5 +1,7 @@
 # Code supplement — Second-order cumulant corrections for ReLU random-feature kernels
 
+[![Lean](https://github.com/SZabolotnii/Ku-Projected-ReLU-Kernels-code-supplement/actions/workflows/lean.yml/badge.svg)](https://github.com/SZabolotnii/Ku-Projected-ReLU-Kernels-code-supplement/actions/workflows/lean.yml)
+
 Code, frozen specifications, result files and the Lean project behind the article
 "Second-order cumulant corrections for ReLU random-feature kernels under non-Gaussian
 weights: accuracy, cost and limits".
